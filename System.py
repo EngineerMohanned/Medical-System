@@ -3,7 +3,7 @@ from tkinter import messagebox
 from tkinter import ttk
 import sqlite3
 
-# Eng Mohanned Amer    
+# Code By Eng Mohanned Amer    
 con = sqlite3.connect("MyHospital.db")
 cur = con.cursor()
 
